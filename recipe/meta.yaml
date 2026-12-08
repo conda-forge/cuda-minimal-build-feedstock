@@ -1,4 +1,4 @@
-{% set version = "13.5.0" %}
+{% set version = "13.5.1" %}
 
 package:
   name: cuda-minimal-build
@@ -17,9 +17,9 @@ requirements:
     - __linux  # [linux]
     - __win    # [win]
     - cuda-compiler {{ version }}
-    - cuda-cudart-dev 13.5.37
+    - cuda-cudart-dev 13.5.76
     - cuda-cccl 13.3.5.0.6
-    - cuda-profiler-api 13.5.25
+    - cuda-profiler-api 13.5.76
 
 test:
   commands:
